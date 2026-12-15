@@ -22,6 +22,25 @@
     }
   </style>
 </head>
+
+<script src="https://static.worksmobile.net/static/wm/woff/edge/3.7.4/sdk.js"></script>
+
+<script>
+window.addEventListener("load", async () => {
+  try {
+    await woff.init({
+      woffId: "発行されたWOFF ID"
+    });
+
+    alert("WOFFの初期化に成功しました");
+  } catch (error) {
+    alert("エラー：" + error.message);
+  }
+});
+</script>
+
+
+  
 <body>
   <h2>WOFFテストアプリ</h2>
   <p>LINE WORKSから起動しました！</p>
